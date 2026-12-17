@@ -506,7 +506,6 @@ flowchart LR
     D --> E["5️⃣ npm run lint && npm run build"]
     E --> F["6️⃣ Review diff for secrets,\ndead code, regressions"]
 ```
-
 ---
 
 ## 📄 License
